@@ -132,7 +132,7 @@ An interactive Power BI dashboard was built to present the analyzed data visuall
 
 The dashboard provides an overview of customer purchasing behavior, revenue patterns, product performance, customer segmentation, subscription behavior, discount usage, shipping behavior, and demographic trends.
 
-![Customer Shopping Behavior Power BI Dashboard](dashboar.png)
+![Customer Shopping Behavior Power BI Dashboard](dashboard.png)
 
 ## 4. Business Recommendations
 
@@ -162,7 +162,12 @@ Focus marketing efforts on high-revenue age groups and express-shipping users.
 customer-shopping-behavior-analysis/
 │
 ├── Customer_Shopping_Behavior_Analysis.ipynb
-├── dashboar.png
+├── Customer Shopping Behavior Analysis.pdf
+├── customer_behaviour_sql_quries.sql
+├── customer_shopping_behavior.csv
+├── customer-behavior.pbix
+├── Shopping Insights.pptx
+├── dashboard.png
 ├── README.md
 │
 ├── sql/
